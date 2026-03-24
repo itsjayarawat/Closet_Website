@@ -1,1 +1,150 @@
 
+.navbar-brand:hover{
+    color: #30cd98 !important;
+}
+
+.nav-item .nav-link{
+    color: black !important;
+}
+
+.nav-item .nav-link:hover{
+    color: #30cd98 !important;
+}
+
+.carousel-inner img{
+    height: 550px;
+    width: 100%;
+}
+
+.carousel-caption{
+    top: 220px !important;
+    bottom: 0 !important;
+}
+
+.carousel-caption{
+    text-shadow: 0 0 5px black;
+}
+
+#popular .headings a:hover{
+    color: #30cd98 !important;
+}
+
+#popular img{
+    height: 100%;
+    width: 100%;
+}
+
+#loadmore .load button{
+    background-color: #30cd98 !important;
+}
+
+#loadmore .load button:hover{
+    background-color: white !important;
+    color: #30cd98 !important;
+}
+
+#loadmore .pics img{
+    height: 245px;
+}
+
+#fast .premium{
+    height: 100%;
+}
+
+/* #fast .bg-light:hover{
+    color: white !important;
+    background-color: #30cd98 !important;
+}
+
+#fast .fa-3x:hover{
+    color: white !important;
+} */
+
+#fast .bg-light:hover, #fast .fa-3x:hover {
+    color: white !important;
+    background-color: #30cd98 !important;
+}
+
+footer{
+    background-color: #f8f8f8 !important;
+}
+
+.bag a:hover{
+    color: #30cd98 !important;
+}
+.bag .content p:hover{
+    color: black !important;
+}
+.support h2:hover{
+    color: #30cd98 !important;
+}
+
+.support .text-muted:hover{
+    color: black !important;
+}
+
+.stay h2:hover{
+    color: #30cd98 !important;
+}
+
+.social-icons a:hover{
+    color: #30cd98 !important;
+}
+
+.input-group-text{
+    background-color: #30cd98 !important;
+    color: white !important;
+}
+.vikas p:hover{
+    color: black !important;
+}
+
+.vikas a:hover{
+    color: #30cd98 !important;
+}
+
+/* Subscribe to our Newsletter styles */
+.subscribe-wrapper {
+    position: relative;
+    max-width:300px;
+  }
+
+  .subscribe-input {
+    border-radius: 50px;
+    padding-left: 20px;
+    padding-right: 60px; /* Space for the button */
+    height: 45px;
+    border: none;
+    background-color: white;
+    width: 100%;
+  }
+
+  .subscribe-button {
+    position: absolute;
+    top: 50%;
+    /* right: 5px; */
+    right: 1px;
+    transform: translateY(-50%);
+    background-color: #30cd98;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .subscribe-button i {
+    color: white;
+  }
+
+  .badge.text-bg-success{
+    background-color: #30cd98 !important;
+  }
+
+  .badge.text-bg-warning{
+    background-color: #b9a735 !important;
+    color: white !important;
+  }
+
